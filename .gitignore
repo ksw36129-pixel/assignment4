@@ -1,0 +1,18 @@
+# 빌드 결과물
+*.o
+*.ko
+*.mod.c
+*.order
+*.symvers
+.tmp_versions/
+*.cmd
+*.a
+*.d
+*.lst
+vmlinux*
+modules.builtin*
+
+# 임시 파일
+*.old
+*~
+
